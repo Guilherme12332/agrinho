@@ -1,0 +1,132 @@
+/* Resetando estilos padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos principais */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Estilo do cabeçalho */
+header {
+    background: #4CAF50;
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+}
+
+/* Estilo das seções */
+section {
+    padding: 40px 0;
+}
+
+/* Seção de Introdução */
+.intro h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.intro p {
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+/* Seção Campo e Cidade */
+.campo-cidade {
+    background-color: #e7f8e9;
+}
+
+.campo-cidade .grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.campo-cidade .campo, 
+.campo-cidade .cidade {
+    flex: 1;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+}
+
+.campo-cidade img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.campo-cidade h3 {
+    font-size: 1.5rem;
+    margin-top: 15px;
+}
+
+/* Seção Benefícios */
+.beneficios {
+    background-color: #f0f0f0;
+}
+
+.beneficios .grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.beneficio {
+    flex: 1;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+}
+
+.beneficio img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.beneficio h3 {
+    font-size: 1.5rem;
+    margin-top: 15px;
+}
+
+/* Seção de Conclusão */
+.conclusao h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.conclusao p {
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+/* Estilo do rodapé */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 1rem;
+}
